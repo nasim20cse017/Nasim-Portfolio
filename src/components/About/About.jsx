@@ -63,7 +63,7 @@ const About = () => {
           <div className="flex flex-wrap gap-4 justify-center md:justify-start mb-10">
             {/* CV Download Button */}
             <a
-              href="https://drive.google.com/file/d/1y8Tqv3PVKIjAlyLdVJTIkHZWd5DTaGf3/view?usp=drive_link"
+              href="https://drive.google.com/drive/folders/1TkjxpXIIC9FrANSDDS_yr6tI0iV4g94o"
               target="_blank"
               rel="noopener noreferrer"
               className="
