@@ -61,9 +61,9 @@ const About = () => {
 
           {/* Buttons Container */}
           <div className="flex flex-wrap gap-4 justify-center md:justify-start mb-10">
-            {/* CV Download Button */}
+            {/* Resume Download Button */}
             <a
-              href="https://drive.google.com/file/d/117nW-yxJbDmGqi5F16jF3va8i5Sv349G/view?usp=sharing"
+              href="https://drive.google.com/file/d/1ZXnQJnGEprZhoOir3hDsvBTfI_I_wfJA/view?usp=sharing"
               target="_blank"
               rel="noopener noreferrer"
               className="
@@ -77,7 +77,7 @@ const About = () => {
               <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                 <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4" />
               </svg>
-              Download CV
+              Download Resume
             </a>
 
             {/* Contact Button */}
